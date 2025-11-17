@@ -45,23 +45,23 @@ export async function createHeatmap(
     try {
       const impl = new WebGpuRenderer(canvas, { ...opts, engine: 'webgpu' })
       await impl.init()
-      console.info('[heatmap.ts] Using WebGPU engine (auto)')
+      console.info('[gpu-heatmap] Using WebGPU engine (auto)')
       return impl
     } catch (err) {
-      console.warn('[heatmap.ts] WebGPU init failed, falling back to WebGL2', err)
+      console.warn('[gpu-heatmap] WebGPU init failed, falling back to WebGL2', err)
     }
   } else {
-    console.info('[heatmap.ts] WebGPU not available, trying WebGL2')
+    console.info('[gpu-heatmap] WebGPU not available, trying WebGL2')
   }
 
   // 2) Fallback to WebGL2
   try {
     const impl = new WebGl2Renderer(canvas, { ...opts, engine: 'webgl2' })
     await impl.init()
-    console.info('[heatmap.ts] Using WebGL2 engine (fallback)')
+    console.info('[gpu-heatmap] Using WebGL2 engine (fallback)')
     return impl
   } catch (err) {
-    console.error('[heatmap.ts] WebGL2 fallback also failed', err)
+    console.error('[gpu-heatmap] WebGL2 fallback also failed', err)
     throw new Error('No compatible rendering engine found (WebGPU and WebGL2 both unavailable or failed to init)')
   }
 }

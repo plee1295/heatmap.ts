@@ -1,4 +1,4 @@
-# heatmap.ts
+# gpu-heatmap
 
 ⚠️ WORK IN PROGRESS ⚠️
 
@@ -16,13 +16,13 @@ Optimized for visualizing **hundreds of thousands to millions of points** in rea
 ## Installation
 
 ```bash
-npm install heatmap.ts
+npm install gpu-heatmap
 ```
 
 ## Basic Usage
 
 ```typescript
-import { createHeatmapApp } from 'heatmap.ts'
+import { createHeatmapApp } from 'gpu-heatmap'
 
 const canvas = document.querySelector('#heat')
 
@@ -163,7 +163,7 @@ type HeatmapApp = {
 If you want direct control:
 
 ```typescript
-import { createHeatmap } from 'heatmap.ts'
+import { createHeatmap } from 'gpu-heatmap'
 
 const heat = await createHeatmap(canvas, {
   engine: 'auto',

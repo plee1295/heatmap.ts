@@ -1,5 +1,5 @@
 {
-  "name": "heatmap.ts",
+  "name": "gpu-heatmap",
   "version": "0.1.0",
   "description": "High-performance WebGPU/WebGL2 heatmap renderer for click data",
   "license": "MIT",
