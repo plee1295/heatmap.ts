@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    // still output type defs
+    "declaration": true,
+    "declarationMap": false,
+    "sourceMap": false,
+    "removeComments": true,
+    "outDir": "dist"
+  },
+  "exclude": [
+    "src/demo",
+    "**/*.test.ts",
+    "**/*.spec.ts"
+  ]
+}
