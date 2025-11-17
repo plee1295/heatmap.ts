@@ -1,5 +1,7 @@
 # heatmap.ts
 
+⚠️ WORK IN PROGRESS ⚠️
+
 A high-performance heatmap renderer powered by **WebGPU** with automatic WebGL2 fallback.  
 Optimized for visualizing **hundreds of thousands to millions of points** in real time.
 
