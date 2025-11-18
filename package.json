@@ -1,6 +1,6 @@
 {
   "name": "gpu-heatmap",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "High-performance WebGPU/WebGL2 heatmap renderer for click data",
   "license": "MIT",
   "type": "module",
@@ -23,7 +23,7 @@
   "scripts": {
     "build:types": "tsc -p tsconfig.types.json",
     "build:bundle": "tsup",
-    "build": "npm run build:types && npm run build:bundle",
+    "build": "npm run build:bundle && npm run build:types",
     "prepublishOnly": "npm run build",
     "dev": "vite",
     "preview": "vite preview"
